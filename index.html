@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Build Bridge — Where African Talent Gets Its First Break</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ╔══════════════ NAV ══════════════╗ -->
+<nav>
+  <a href="#" class="logo">
+    <div class="logo-mark">
+      <svg width="16" height="14" viewBox="0 0 16 14" fill="none">
+        <path d="M2 12L8 3L14 12" stroke="#07090F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M5 8.5H11" stroke="#07090F" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>
+    </div>
+    Build<span>Bridge</span>
+  </a>
+  <div class="nav-links">
+    <a href="#problem">Why it matters</a>
+    <a href="#how">How it works</a>
+    <a href="#segments">Who it's for</a>
+    <a href="#pricing">Pricing</a>
+  </div>
+  <div class="nav-actions">
+    <button class="btn btn-outline" onclick="openLogin()">Log in</button>
+    <button class="btn btn-solid" onclick="openStartModal()">Get Started Free</button>
+  </div>
+
+  <!-- mobile hamburger -->
+  <button class="hamburger" onclick="toggleMobileMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#problem" onclick="toggleMobileMenu()">Why it matters</a>
+  <a href="#how" onclick="toggleMobileMenu()">How it works</a>
+  <a href="#segments" onclick="toggleMobileMenu()">Who it's for</a>
+  <a href="#pricing" onclick="toggleMobileMenu()">Pricing</a>
+  <button class="btn btn-outline" onclick="toggleMobileMenu(); openLogin()">Log in</button>
+  <button class="btn btn-solid" onclick="toggleMobileMenu(); openStartModal()">Get Started Free</button>
+</div>
+
+<!-- ╔══════════════ HERO ══════════════╗ -->
+<section class="hero">
+  <div class="hero-grid">
+
+    <!-- Left: copy -->
+    <div>
+      <div class="hero-pill">
+        <span class="pill-dot"></span>
+        🌍 Built for African students &amp; businesses
+      </div>
+      <h1>
+        Your skills.<br>
+        Your first <span class="g">client</span>.<br>
+        Found <span class="o">here</span>.
+      </h1>
+      <p class="hero-sub">
+        Build Bridge connects African university students and young professionals with businesses that need affordable, quality digital work — with M-Pesa payments built in from day one.
+      </p>
+      <div class="hero-ctas">
+        <button class="btn btn-solid btn-lg" onclick="showJobs()">Find work →</button>
+        <button class="btn btn-outline btn-lg" onclick="showTalent()">Hire Talent</button>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <span class="stat-num">10%</span>
+          <span class="stat-lbl">Commission only</span>
+        </div>
+        <div>
+          <span class="stat-num">M-Pesa</span>
+          <span class="stat-lbl">Payments ready</span>
+        </div>
+        <div>
+          <span class="stat-num">Zero</span>
+          <span class="stat-lbl">XP required</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: match animation -->
+    <div class="hero-visual">
+      <div class="mv-center">
+        <div class="mv-toast">
+          ✅ <strong>Match found!</strong> &nbsp;Logo design · KSh 2,500
+        </div>
+        <div class="mv-conn"><div class="conn-dot"></div></div>
+        <div class="mv-line"></div>
+        <div class="mv-card top">
+          <div class="av av-g">AK</div>
+          <div>
+            <span class="card-name">Amara K.</span>
+            <span class="card-role">Graphic Design · Nairobi</span>
+          </div>
+        </div>
+        <div class="mv-bridge">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+            <path d="M3 16L11 6L19 16" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M7 12H15" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="mv-card bot">
+          <div class="av av-o">TB</div>
+          <div style="min-width:0;flex:1">
+            <span class="card-name">TechBiz Ltd</span>
+            <span class="card-role">Needs brand kit · 2h ago</span>
+          </div>
+          <div class="mpesa-pill">M-PESA</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ╔══════════════ TRUST BAR ══════════════╗ -->
+<div class="trust-bar">
+  <span class="trust-label">Early adopters from</span>
+  <div class="uni-list">
+    <span class="uni"><span>University of Nairobi</span></span>
+    <span class="uni"><span>Strathmore</span></span>
+    <span class="uni"><span>JKUAT</span></span>
+    <span class="uni"><span>KCA University</span></span>
+    <span class="uni"><span>Kabarak</span></span>
+    <span class="uni"><span>Daystar</span></span>
+    <span class="uni"><span>USIU</span></span>
+  </div>
+</div>
+
+<!-- ╔══════════════ PROBLEM ══════════════╗ -->
+<section class="section section-alt" id="problem">
+  <div class="container">
+    <p class="eyebrow">The gap we're closing</p>
+    <h2>Talented students.<br>Underserved businesses. No bridge.</h2>
+    <p class="section-sub">Three problems holding back Africa's digital economy — and why existing platforms don't solve them.</p>
+    <div class="grid-3">
+      <div class="prob-card">
+        <span class="prob-icon">🎓</span>
+        <div class="prob-title">Students can't break in</div>
+        <p class="prob-desc">Young African developers, designers, and writers have real skills but can't land their first client. Fiverr and Upwork are flooded with seasoned global competition.</p>
+      </div>
+      <div class="prob-card">
+        <span class="prob-icon">💸</span>
+        <div class="prob-title">Agencies cost too much</div>
+        <p class="prob-desc">Small businesses and startups need websites, logos, and social content — but can't afford agency rates and don't know where to find reliable, affordable local talent.</p>
+      </div>
+      <div class="prob-card">
+        <span class="prob-icon">🌍</span>
+        <div class="prob-title">Platforms ignore Africa</div>
+        <p class="prob-desc">No local payments. No campus onboarding. No beginner-friendly trust signals. Existing platforms weren't designed for the African market — Build Bridge is.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════════ FEATURES ══════════════╗ -->
+<section class="section" id="features">
+  <div class="container">
+    <p class="eyebrow">The solution</p>
+    <h2>Everything you need to start — built for here.</h2>
+    <p class="section-sub">From profile to first payment, Build Bridge removes every barrier for first-time freelancers and the local businesses who need them.</p>
+    <div class="grid-3">
+
+      <div class="feat-card clickable" onclick="showFeatureDetails(this)">
+        <div class="feat-icon">🪪</div>
+        <div class="feat-title">Portfolio from day one</div>
+        <p class="feat-desc">Sign up and build your profile in minutes — no work history needed. Showcase university projects, personal work, or your masterclass certificates.</p>
+        <div class="more-info" style="display:none;">
+          Upload up to 10 portfolio items, add links to GitHub or Behance, and get a shareable profile URL you can send to anyone.
+        </div>
+        <span class="feat-toggle">Learn more ↓</span>
+      </div>
+
+      <div class="feat-card clickable" onclick="showFeatureDetails(this)">
+        <div class="feat-icon orange-bg">⚡</div>
+        <div class="feat-title">AI-powered job matching</div>
+        <p class="feat-desc">Our system recommends jobs matched to your skill level — so beginners don't get buried competing against seasoned pros for the same listing.</p>
+        <div class="more-info" style="display:none;">
+          The matching engine reads your skills, past work, and review score to surface listings where you actually have a shot. Updated daily.
+        </div>
+        <span class="feat-toggle">Learn more ↓</span>
+      </div>
+
+      <div class="feat-card clickable" onclick="showFeatureDetails(this)">
+        <div class="feat-icon">📱</div>
+        <div class="feat-title">Mobile-first &amp; M-Pesa ready</div>
+        <p class="feat-desc">Built for African data realities. Works great on any phone. Get paid directly to M-Pesa or Airtel Money — no dollar account needed.</p>
+        <div class="more-info" style="display:none;">
+          Payments settle within 24 hours of client approval. No minimum withdrawal, no hidden transfer fees.
+        </div>
+        <span class="feat-toggle">Learn more ↓</span>
+      </div>
+
+      <div class="feat-card clickable" onclick="showFeatureDetails(this)">
+        <div class="feat-icon orange-bg">🎓</div>
+        <div class="feat-title">Masterclass system</div>
+        <p class="feat-desc">Complete short skill-based courses to unlock higher-paying job categories and earn verified badges visible to every client on your profile.</p>
+        <div class="more-info" style="display:none;">
+          Courses range from 30 minutes to 3 hours. Badges are permanent and verified by Build Bridge — clients can click to confirm they're real.
+        </div>
+        <span class="feat-toggle">Learn more ↓</span>
+      </div>
+
+      <div class="feat-card clickable" onclick="showFeatureDetails(this)">
+        <div class="feat-icon">💬</div>
+        <div class="feat-title">Messaging &amp; reviews</div>
+        <p class="feat-desc">Communicate directly with clients, agree on deliverables, then build a review track record that makes landing the next job even easier.</p>
+        <div class="more-info" style="display:none;">
+          All messages are saved so there's always a clear record of what was agreed. Both sides leave reviews — fairness is baked in.
+        </div>
+        <span class="feat-toggle">Learn more ↓</span>
+      </div>
+
+      <div class="feat-card clickable" onclick="showFeatureDetails(this)">
+        <div class="feat-icon orange-bg">🏫</div>
+        <div class="feat-title">Campus ambassador network</div>
+        <p class="feat-desc">Get support from student ambassadors at your university — in-person onboarding, WhatsApp groups, and community events to land your first gig.</p>
+        <div class="more-info" style="display:none;">
+          Ambassadors are current students, not company reps. They hold bi-weekly sessions and can answer questions in Swahili or English.
+        </div>
+        <span class="feat-toggle">Learn more ↓</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════════ HOW IT WORKS ══════════════╗ -->
+<section class="section section-alt" id="how">
+  <div class="container">
+    <p class="eyebrow">How it works</p>
+    <h2>From signup to payday in three steps.</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-circle">1</div>
+        <div class="step-title">Create your profile</div>
+        <p class="step-desc">Sign up, add your skills and portfolio samples. Students get a beginner badge so businesses know what to expect — and hire with confidence.</p>
+      </div>
+      <div class="step">
+        <div class="step-circle">2</div>
+        <div class="step-title">Find &amp; land a job</div>
+        <p class="step-desc">Browse matched listings, send a proposal, and agree on scope and price directly with the client — no middleman, no guessing.</p>
+      </div>
+      <div class="step">
+        <div class="step-circle">3</div>
+        <div class="step-title">Deliver &amp; get paid</div>
+        <p class="step-desc">Submit your work, get approval, and receive payment straight to M-Pesa. Leave a review, build your reputation, grow your rate.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════════ SEGMENTS ══════════════╗ -->
+<section class="section" id="segments">
+  <div class="container">
+    <p class="eyebrow">Who it's for</p>
+    <h2>Two sides. One platform.</h2>
+    <div class="grid-2">
+      <div class="seg-card students">
+        <span class="seg-icon">🧑‍💻</span>
+        <div class="seg-title">Students &amp; young freelancers</div>
+        <p class="seg-sub">You already have the skills. Build Bridge gives you the clients, the structure, and the payment rails to actually earn from them.</p>
+        <div class="tags">
+          <span class="tag g">University students</span>
+          <span class="tag g">Bootcamp graduates</span>
+          <span class="tag g">Junior developers</span>
+          <span class="tag g">Young designers</span>
+          <span class="tag g">Content creators</span>
+          <span class="tag">First-time freelancers</span>
+        </div>
+        <button class="btn btn-solid seg-btn" onclick="openFreelancerForm()">Join as freelancer →</button>
+      </div>
+      <div class="seg-card businesses">
+        <span class="seg-icon">🏢</span>
+        <div class="seg-title">Businesses &amp; startups</div>
+        <p class="seg-sub">Get quality digital work done fast, without agency fees. Pay locally, communicate directly, and support African talent in the process.</p>
+        <div class="tags">
+          <span class="tag o">SMEs &amp; startups</span>
+          <span class="tag o">NGOs</span>
+          <span class="tag o">Local retailers</span>
+          <span class="tag o">Event companies</span>
+          <span class="tag o">Tech founders</span>
+          <span class="tag">Solopreneurs</span>
+        </div>
+        <button class="btn btn-outline seg-btn" onclick="openJobForm()">Post a job →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════════ PRICING ══════════════╗ -->
+<section class="section section-alt" id="pricing">
+  <div class="container">
+    <div class="pricing-wrap">
+      <div>
+        <p class="eyebrow">Pricing &amp; payments</p>
+        <h2>Simple pricing.<br>Local payments.</h2>
+        <p class="section-sub" style="margin-bottom:0">No subscription to start. We only earn when you do — just 10% on completed jobs. Upgrade any time for more visibility and features.</p>
+        <div class="pay-methods">
+          <div class="pay-chip mpesa">M-Pesa ✓</div>
+          <div class="pay-chip">Airtel Money</div>
+          <div class="pay-chip">Bank transfer</div>
+        </div>
+      </div>
+      <div class="price-box">
+        <div class="price-row">
+          <span class="price-lbl">Basic freelancer</span>
+          <span class="price-val">Free forever</span>
+        </div>
+        <div class="price-row">
+          <span class="price-lbl">Transaction commission</span>
+          <span class="price-val">10% per job</span>
+        </div>
+        <div class="price-row">
+          <span class="price-lbl">Premium freelancer</span>
+          <span class="price-val">KSh 299 / mo</span>
+        </div>
+        <div class="price-row">
+          <span class="price-lbl">Business subscription</span>
+          <span class="price-val">KSh 999 / mo</span>
+        </div>
+        <div class="price-note">
+          ✅ &nbsp;You keep 90% of every job. We only take our cut when you get paid.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════════ CTA ══════════════╗ -->
+<section class="cta-section">
+  <div class="cta-inner">
+    <p class="eyebrow" style="text-align:center">Launching soon</p>
+    <h2>Be first on the bridge.</h2>
+    <p class="cta-sub">Build Bridge is launching across Kenyan campuses. Sign up now for early access, a free verified badge, and priority job matching at launch.</p>
+    <div class="cta-btns">
+      <button class="btn btn-solid btn-lg" onclick="openFreelancerForm()">Join as a freelancer →</button>
+      <button class="btn btn-outline btn-lg" onclick="openJobForm()">Post a Job</button>
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════════ FOOTER ══════════════╗ -->
+<footer>
+  <a href="#" class="logo" style="text-decoration:none">
+    <div class="logo-mark">
+      <svg width="16" height="14" viewBox="0 0 16 14" fill="none">
+        <path d="M2 12L8 3L14 12" stroke="#07090F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M5 8.5H11" stroke="#07090F" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>
+    </div>
+    Build<span>Bridge</span>
+  </a>
+  <span class="footer-copy">© 2025 Build Bridge · Built in Nairobi, for Africa.</span>
+  <div class="footer-links">
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+    <a href="#" onclick="event.preventDefault(); openContact()">Contact</a>
+  </div>
+</footer>
+
+<!-- ╔══════════════ MODALS ══════════════╗ -->
+
+<!-- Login -->
+<div id="loginModal" class="modal">
+  <div class="modal-content">
+    <button class="close" onclick="closeLogin()" aria-label="Close">&times;</button>
+    <h2>Log in</h2>
+    <p class="modal-sub">Welcome back. Pick up where you left off.</p>
+    <form id="loginForm">
+      <label>Email address
+        <input type="email" placeholder="you@university.ac.ke" required>
+      </label>
+      <label>Password
+        <input type="password" placeholder="Your password" required>
+      </label>
+      <button type="submit" class="btn btn-solid btn-full">Log in</button>
+      <p class="modal-footer-note">No account? <a href="#" onclick="closeLogin(); openStartModal()">Get started free →</a></p>
+    </form>
+  </div>
+</div>
+
+<!-- Freelancer registration -->
+<div id="freelancerModal" class="modal">
+  <div class="modal-content">
+    <button class="close" onclick="closeFreelancerForm()" aria-label="Close">&times;</button>
+    <h2>Join as a freelancer</h2>
+    <p class="modal-sub">Free to sign up. We only earn when you do.</p>
+    <form id="freelancerForm">
+      <label>Full name
+        <input type="text" placeholder="e.g. Amara Kamau" required>
+      </label>
+      <label>Email address
+        <input type="email" placeholder="you@university.ac.ke" required>
+      </label>
+      <label>Your main skill
+        <input type="text" placeholder="e.g. Graphic Design, Web Dev, Copywriting" required>
+      </label>
+      <label>University / Institution
+        <input type="text" placeholder="e.g. Strathmore University">
+      </label>
+      <label>Tell clients what you can do
+        <textarea placeholder="Short bio — what you're good at, what kind of work you're looking for..."></textarea>
+      </label>
+      <button type="submit" class="btn btn-solid btn-full">Create my profile →</button>
+    </form>
+  </div>
+</div>
+
+<!-- Post a job -->
+<div id="jobModal" class="modal">
+  <div class="modal-content">
+    <button class="close" onclick="closeJobForm()" aria-label="Close">&times;</button>
+    <h2>Post a job</h2>
+    <p class="modal-sub">Describe what you need — matched freelancers will respond.</p>
+    <form id="jobForm">
+      <label>Job title
+        <input type="text" placeholder="e.g. Logo design for my café" required>
+      </label>
+      <label>Budget (KSh)
+        <input type="number" placeholder="e.g. 3000" min="500" required>
+      </label>
+      <label>Skills needed
+        <input type="text" placeholder="e.g. Illustrator, Photoshop">
+      </label>
+      <label>Project description
+        <textarea placeholder="What do you need done? Any deadlines, references, or important details..." required></textarea>
+      </label>
+      <button type="submit" class="btn btn-solid btn-full">Post job →</button>
+    </form>
+  </div>
+</div>
+
+<!-- Get started (path chooser) -->
+<div id="startModal" class="modal">
+  <div class="modal-content modal-narrow">
+    <button class="close" onclick="closeStartModal()" aria-label="Close">&times;</button>
+    <h2>How do you want to use Build Bridge?</h2>
+    <p class="modal-sub">Pick the one that fits — you can always switch later.</p>
+    <div class="start-options">
+      <button class="start-option" onclick="openFreelancerForm()">
+        <span class="start-icon">🧑‍💻</span>
+        <strong>I want to find work</strong>
+        <span>Join as a freelancer, build your portfolio, get hired</span>
+      </button>
+      <button class="start-option" onclick="openJobForm()">
+        <span class="start-icon">🏢</span>
+        <strong>I need someone to hire</strong>
+        <span>Post a job, get matched with local talent, pay via M-Pesa</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Browse jobs -->
+<div id="jobsModal" class="modal">
+  <div class="modal-content">
+    <button class="close" onclick="closeJobs()" aria-label="Close">&times;</button>
+    <h2>Open jobs</h2>
+    <p class="modal-sub">A few of what's live right now — sign up to see all listings.</p>
+    <div class="job-list">
+      <div class="job-card">
+        <div class="job-card-left">
+          <div class="job-title">Logo Design</div>
+          <div class="job-meta">Posted 2h ago · Graphic Design</div>
+        </div>
+        <div class="job-card-right">
+          <span class="job-budget">KSh 2,500</span>
+          <button class="btn btn-solid" onclick="closeJobs(); openFreelancerForm()">Apply</button>
+        </div>
+      </div>
+      <div class="job-card">
+        <div class="job-card-left">
+          <div class="job-title">Business Website</div>
+          <div class="job-meta">Posted 5h ago · Web Development</div>
+        </div>
+        <div class="job-card-right">
+          <span class="job-budget">KSh 15,000</span>
+          <button class="btn btn-solid" onclick="closeJobs(); openFreelancerForm()">Apply</button>
+        </div>
+      </div>
+      <div class="job-card">
+        <div class="job-card-left">
+          <div class="job-title">Social Media Content (1 month)</div>
+          <div class="job-meta">Posted 1d ago · Copywriting</div>
+        </div>
+        <div class="job-card-right">
+          <span class="job-budget">KSh 5,000</span>
+          <button class="btn btn-solid" onclick="closeJobs(); openFreelancerForm()">Apply</button>
+        </div>
+      </div>
+    </div>
+    <button class="btn btn-outline btn-full" onclick="closeJobs(); openFreelancerForm()">Sign up to see all jobs →</button>
+  </div>
+</div>
+
+<!-- Browse talent -->
+<div id="talentModal" class="modal">
+  <div class="modal-content">
+    <button class="close" onclick="closeTalent()" aria-label="Close">&times;</button>
+    <h2>Available freelancers</h2>
+    <p class="modal-sub">Sign up to message any of them directly.</p>
+    <div class="job-list">
+      <div class="job-card">
+        <div class="job-card-left">
+          <div class="av av-g" style="width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.82rem;background:var(--green-soft);color:var(--green);flex-shrink:0">AK</div>
+          <div>
+            <div class="job-title">Amara K.</div>
+            <div class="job-meta">Graphic Designer · Nairobi · ⭐ 4.9</div>
+          </div>
+        </div>
+        <button class="btn btn-solid" onclick="closeTalent(); openJobForm()">Hire</button>
+      </div>
+      <div class="job-card">
+        <div class="job-card-left">
+          <div class="av av-o" style="width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.82rem;background:var(--orange-soft);color:var(--orange);flex-shrink:0">BM</div>
+          <div>
+            <div class="job-title">Brian M.</div>
+            <div class="job-meta">Web Developer · Kisumu · ⭐ 4.7</div>
+          </div>
+        </div>
+        <button class="btn btn-solid" onclick="closeTalent(); openJobForm()">Hire</button>
+      </div>
+      <div class="job-card">
+        <div class="job-card-left">
+          <div class="av av-g" style="width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.82rem;background:var(--green-soft);color:var(--green);flex-shrink:0">FN</div>
+          <div>
+            <div class="job-title">Faith N.</div>
+            <div class="job-meta">Content Writer · Mombasa · ⭐ 5.0</div>
+          </div>
+        </div>
+        <button class="btn btn-solid" onclick="closeTalent(); openJobForm()">Hire</button>
+      </div>
+    </div>
+    <button class="btn btn-outline btn-full" onclick="closeTalent(); openJobForm()">Post a job to reach all freelancers →</button>
+  </div>
+</div>
+
+<!-- Contact modal -->
+<div id="contactModal" class="modal">
+  <div class="modal-content">
+    <button class="close" onclick="closeContact()" aria-label="Close">&times;</button>
+    <h2>Get in touch</h2>
+    <p class="modal-sub">We're a small team based in Nairobi. We usually reply within one business day.</p>
+
+    <div class="contact-info-cards">
+      <div class="contact-info-card">
+        <span class="contact-info-icon">📧</span>
+        <div>
+          <div class="contact-info-label">General enquiries</div>
+          <a href="mailto:hello@buildbridge.co.ke" class="contact-info-value">hello@buildbridge.co.ke</a>
+        </div>
+      </div>
+      <div class="contact-info-card">
+        <span class="contact-info-icon">⚖️</span>
+        <div>
+          <div class="contact-info-label">Legal &amp; privacy</div>
+          <a href="mailto:legal@buildbridge.co.ke" class="contact-info-value">legal@buildbridge.co.ke</a>
+        </div>
+      </div>
+      <div class="contact-info-card">
+        <span class="contact-info-icon">📍</span>
+        <div>
+          <div class="contact-info-label">Location</div>
+          <span class="contact-info-value">Nairobi, Kenya</span>
+        </div>
+      </div>
+      <div class="contact-info-card">
+        <span class="contact-info-icon">💬</span>
+        <div>
+          <div class="contact-info-label">WhatsApp (campus support)</div>
+          <a href="https://wa.me/254700000000" class="contact-info-value" target="_blank">+254 700 000 000</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-divider"></div>
+
+    <p class="contact-form-label">Or send us a message directly:</p>
+    <form id="contactForm">
+      <label>Your name
+        <input type="text" placeholder="e.g. Brian Mutua" required>
+      </label>
+      <label>Email address
+        <input type="email" placeholder="you@email.com" required>
+      </label>
+      <label>Subject
+        <select>
+          <option value="">Choose a topic...</option>
+          <option>General question</option>
+          <option>Problem with my account</option>
+          <option>Payment issue</option>
+          <option>Report a user</option>
+          <option>Campus ambassador programme</option>
+          <option>Press / media</option>
+          <option>Other</option>
+        </select>
+      </label>
+      <label>Message
+        <textarea placeholder="What's on your mind?" required></textarea>
+      </label>
+      <button type="submit" class="btn btn-solid btn-full">Send message →</button>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
