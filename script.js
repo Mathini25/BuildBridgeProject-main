@@ -1,20 +1,27 @@
 // ── Modal helpers ──────────────────────────────────────────
 function openModal(id) {
-  document.getElementById(id).style.display = "flex";
+  var modal = document.getElementById(id);
+  modal.style.display = "flex";
+  modal.setAttribute("aria-hidden", "false");
   document.body.style.overflow = "hidden";
 }
 function closeModal(id) {
-  document.getElementById(id).style.display = "none";
+  var modal = document.getElementById(id);
+  modal.style.display = "none";
+  modal.setAttribute("aria-hidden", "true");
   document.body.style.overflow = "";
 }
 
 // Close modal when clicking the dark backdrop
 document.addEventListener("DOMContentLoaded", function () {
   document.querySelectorAll(".modal").forEach(function (modal) {
-    modal.addEventListener("click", function (e) {
-      if (e.target === modal) closeModal(modal.id);
+      modal.setAttribute("role", "dialog");
+      modal.setAttribute("aria-modal", "true");
+      modal.setAttribute("aria-hidden", "true");
+      modal.addEventListener("click", function (e) {
+        if (e.target === modal) closeModal(modal.id);
+      });
     });
-  });
 
   // Escape key closes any open modal
   document.addEventListener("keydown", function (e) {
@@ -110,7 +117,8 @@ function showFeatureDetails(card) {
 // ── Mobile menu ─────────────────────────────────────────────
 function toggleMobileMenu() {
   var menu = document.getElementById("mobileMenu");
-  menu.classList.toggle("open");
+  var isOpen = menu.classList.toggle("open");
+  document.querySelector(".hamburger").setAttribute("aria-expanded", String(isOpen));
 }
 
 // ── Contact modal ────────────────────────────────────────────

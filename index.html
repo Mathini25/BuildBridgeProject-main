@@ -8,6 +8,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<meta name="description" content="Build Bridge connects African students and young professionals with local businesses for digital work and M-Pesa payments.">
+<meta name="theme-color" content="#07090F">
 </head>
 <body>
 
@@ -34,7 +36,8 @@
   </div>
 
   <!-- mobile hamburger -->
-  <button class="hamburger" onclick="toggleMobileMenu()" aria-label="Menu">
+  <button class="hamburger" onclick="toggleMobileMenu()" aria-label="Menu" aria-controls="mobileMenu" aria-expanded="false">
+    <span class="sr-only">Open menu</span>
     <span></span><span></span><span></span>
   </button>
 </nav>
@@ -49,6 +52,7 @@
   <button class="btn btn-solid" onclick="toggleMobileMenu(); openStartModal()">Get Started Free</button>
 </div>
 
+<main>
 <!-- ╔══════════════ HERO ══════════════╗ -->
 <section class="hero">
   <div class="hero-grid">
@@ -578,7 +582,7 @@
         <span class="contact-info-icon">💬</span>
         <div>
           <div class="contact-info-label">WhatsApp (campus support)</div>
-          <a href="https://wa.me/254700000000" class="contact-info-value" target="_blank">+254 700 000 000</a>
+          <a href="https://wa.me/254700000000" class="contact-info-value" target="_blank" rel="noopener noreferrer">+254 700 000 000</a>
         </div>
       </div>
     </div>
